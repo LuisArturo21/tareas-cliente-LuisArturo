@@ -1,0 +1,42 @@
+{
+  "name": "Luis Arturo Gutiérrez",
+  "headline": "Business Analyst Engeneer",
+"bio": "I’m a Business Analyst Intern at HP Inc., passionate about solving everyday challenges through innovation and continuous improvement. I enjoy diving into processes, identifying inefficiencies, and finding smarter, data-driven ways to improve performance.\n\nWith a mindset focused on problem-solving, I actively contribute to projects that enhance operational efficiency, support decision-making with clear information, and create value through innovation. Whether it's managing data, analyzing trends, or supporting strategic initiatives, I’m always looking for ways to make things better.\n\nI believe that even small improvements can lead to big impacts—and I’m excited to keep learning, collaborating, and delivering meaningful change.",
+  "avatar": "images/IMG-20190608-WA0007.jpg",
+  "contact": {
+    "email": "luisartmotogg@gmail.com"
+  },
+  "skills": [
+    "Microsoft Office",
+    "Power BI",
+    "SQL",
+    "Python",
+    "Machine Learning",
+    "Data Analysis",
+    "Agile Methodologies",
+    "Business Process Modeling"
+  ],
+  "projects": [
+    {
+      "title": "Active SKU Intelligence Optimization",
+      "description": "This is a project that involved developing a machine learning using a logistic regression model to predict the optimal number of active SKUs choosing which products to keep active. The model was trained on historical sales data and other relevant features, and was able to achieve an accuracy of 85% on the test set.",
+      "link": "#There is no link for privacy reasons"
+    },
+    {
+      "title": "Modeling Process Routes",
+      "description": "This project involved developing a web application interface and develop some calculations to show to the user what would happen in some key metrics like cost, speed and predictability if he choses one fullfilment strategy over another. The application allowed users to input data about the different processes and their associated costs, and then generated a visual representation of the process flow.",
+      "link": "#There is no link for privacy reasons"
+    }
+  ],
+  "languages": [
+    {"language": "Español", "level": "Native"},
+    {"language": "Portugués", "level": "Native"},
+    {"language": "Inglés", "level": "Advanced"}
+  ],
+  "contact_info": {
+    "email": "luisartmotogg@gmail.com",
+    "phone": "+52 33 14099045",
+    "linkedin": "https://www.linkedin.com/in/luis-arturo-gutierrez/",
+    "github": "https://github.com/LuisArturo21"
+  }
+}

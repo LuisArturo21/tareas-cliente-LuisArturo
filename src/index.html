@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mi CV - En línea</title>
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <header class="site-header">
+    <img id="avatar" src="images/IMG-20190608-WA0007.jpg" alt="Avatar" />
+    <h1 id="name">Nombre Apellido</h1>
+    <p id="headline">Business Analyst</p>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About me</h2>
+      <p id="bio"></p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul id="skills-list"></ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div id="projects-list"></div>
+    </section>
+
+      <section id="languages">
+      <h2>Languages</h2>
+      <ul id="languages-list"></ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+            <ul id="contact-info"></ul>
+
+      <form id="contact-form" method="POST" novalidate>
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://formsubmit.co/thanks.html">
+        <label>
+          Name
+          <input type="text   " name="name" id="contact-name" required minlength="2"/>
+        </label>
+        <label>
+          Email
+          <input type="email   " name="email" id="contact-email" required/>
+        </label>
+        <label>
+          Mensaje
+          <textarea name="message" id="contact-message" required minlength="5"></textarea>
+        </label>
+        <button type="submit">Enviar</button>
+        <p id="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+@import 'variables';
+@import 'mixins';
+@import 'functions';
+
+html,body {
+  font-family: $font-stack;
+  margin: 0;
+  padding: 0;
+  color: #222;
+  background: #fff;
+  line-height: 1.6;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  box-sizing: border-box;
+
+}
+
+a { color: $primary; }
+img { max-width: 100%; display: block; }
+
+
+
+
